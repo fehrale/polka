@@ -1,0 +1,78 @@
+:root {
+    --line-color: #F3BD75;
+}
+
+.bookWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    max-height: 292px;
+    background-color: #EDE1DC;
+    box-sizing: border-box;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.bookMagazine {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 168px;
+    height: 100%;
+    max-height: 236px;
+    box-sizing: border-box;
+    border-left: 6px solid var(--line-color);
+    background-color: #732739;
+    color: #FFFFFF;
+    border-radius: 4px;
+    font-family: 'Manrope', sans-serif;
+    gap: 6px;
+}
+
+.line {
+    border-bottom: 1px solid var(--line-color);
+    width: 120px;
+}
+
+.bookMagazineNameWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bookMagazineAuthor {
+    font-size: 11px;
+    line-height: 16px;
+    font-weight: 700;
+}
+
+.bookMagazineName {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    font-family: 'Lora', sans-serif;
+    text-align: center;
+}
+
+/*в случае длинного названия добавляем этот стиль к существующему*/
+.bookMagazineNameOptimal {
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.bookMagazineAlpha {
+    color: var(--line-color);
+    font-size: 56px;
+    line-height: 64px;
+    font-family: 'Lora', sans-serif;
+}
+
+.bookMagazineDate {
+    font-size: 11px;
+    line-height: 16px;
+    font-weight: 700;
+}

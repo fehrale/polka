@@ -1,0 +1,22 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #F8F7F2;
+}
+
+#root {
+    font-family: "Lora", serif;
+    box-sizing: border-box;
+    padding: 0 120px;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1200px;
+    justify-content: center;
+    align-items: center;
+    gap: 36px;
+}

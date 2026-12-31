@@ -1,0 +1,57 @@
+.bookNameSection {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.bookNameWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.bookName {
+    font-size: 20px;
+    line-height: 26px;
+    color: #182F2C;
+    font-weight: 600;
+    font-family: 'Lora', serif;
+    display: -webkit-box;           /* Включаем старую модель флекс-бокса для работы свойства ниже */
+    -webkit-line-clamp: 2;          /* Указываем нужное количество строк */
+    -webkit-box-orient: vertical;   /* Направляем блоки вертикально */
+    overflow: hidden;
+    margin-right: 8px;
+}
+
+.bookNameAuthor {
+    font-size: 14px;
+    line-height: 21px;
+    color: #526662;
+    font-weight: 500;
+    font-family: 'Manrope', serif;
+}
+
+.icon {
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.icon path {
+    transition: fill 0.2s ease, stroke 0.2s ease;
+}
+
+.icon:hover {
+    path:nth-child(1) {
+        fill: #182F2C;
+    }
+
+    path:nth-child(2) {
+        stroke: #125748;
+    }
+
+    path:nth-child(3) {
+        fill: #F8F7F2;
+    }
+}

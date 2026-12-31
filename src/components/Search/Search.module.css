@@ -1,0 +1,97 @@
+:root {
+    --main-font-weight: 500;
+    --white-color: #FFFFFF;
+    --main-radius: 12px;
+    --main-font-size: 16px;
+    --main-line-height: 24px;
+}
+
+.search {
+    width: 100%;
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.searchLogo {
+    font-size: 52px;
+    margin: 0;
+    padding: 0;
+    color: #182F2C;
+    font-weight: var(--main-font-weight);
+    line-height: 64px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 620px;
+    min-height: 52px;
+    gap: 8px;
+}
+
+.searchWrapper {
+    border: 1px solid #D6DFD8;
+    background-color: var(--white-color);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: var(--main-radius);
+    flex-grow: 1;
+    height: 100%;
+    min-height: 52px;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.searchIcon {
+    width: 20px;
+    height: 20px;
+    opacity: 50%;
+}
+
+.searchInput {
+    border: none;
+    background: none;
+    flex-grow: 1;
+    font-family: 'Manrope', sans-serif;
+    font-size: var(--main-font-size);
+    font-weight: var(--main-font-weight);
+    line-height: var(--main-line-height);
+    color: #182F2C;
+}
+
+.searchInput:focus {
+    outline: none;
+}
+
+.searchInput::placeholder {
+    color: #526662;
+}
+
+.closeIcon {
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    width: 44px;
+    height: 44px;
+}
+
+.searchBtn {
+    box-sizing: border-box;
+    border: none;
+    border-radius: var(--main-radius);
+    background-color: #125748;
+    color: var(--white-color);
+    font-size: var(--main-font-size);
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    line-height: var(--main-line-height);
+    flex-shrink: 0;
+    width: 108px;
+    height: 48px;
+    cursor: pointer;
+}

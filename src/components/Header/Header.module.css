@@ -1,0 +1,65 @@
+:root {
+    --text-color: #125748;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 89px;
+    box-sizing: border-box;
+    padding: 20px 0;
+    border-bottom: 1px solid #D6DFD8;
+}
+
+.headerIcon {
+    width: 30px;
+}
+
+.headerLogo {
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-left: 10px;
+}
+
+.headerNav {
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+    gap: 29px;
+    color: var(--text-color);
+    font-family: "Manrope", sans-serif;
+    cursor: pointer;
+}
+
+.wishlist {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.wishlist:hover .bookmark {
+    fill: #182F2C;
+    transition: 1.5s;
+}
+
+.wishlistCount {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--text-color);
+    border-radius: 12px;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: bold;
+    width: 24px;
+    height: 24px;
+}
+
